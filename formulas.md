@@ -2,7 +2,7 @@ $$J(A,B) = \frac{|A \cap B|}{|A \cup B|}$$
 
 $$tfidf(t,d) = \frac{tf(t,d)}{\sum_{k} tf(k,d)} \cdot \ln \frac{N}{1 + df(t)}$$
 
-$$p = \mathrm{softmax}(W \cdot h_{\mathrm{<[BOS_never_used_51bce0c785ca2f68081bfa7d91973934]>}} + b), \quad s_i = p_{\mathrm{pos}} - p_{\mathrm{neg}} \in [-1, 1]$$
+$$p = \mathrm{softmax}(W \cdot h_{CLS} + b), \quad s_i = p_{\mathrm{pos}} - p_{\mathrm{neg}} \in [-1, 1]$$
 
 $$P(c|d) \propto P(c) \cdot \prod_{i} P(w_i|c), \quad P(w|c) = \frac{N(w,c) + 1}{N(c) + |V|}$$
 
