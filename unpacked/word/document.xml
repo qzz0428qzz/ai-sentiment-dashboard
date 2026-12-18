@@ -1,0 +1,3386 @@
+<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
+  <w:body>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="0" w:type="auto"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="000000"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="000000"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="000000"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="000000"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="000000"/>
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="000000"/>
+        </w:tblBorders>
+        <w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="8834"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w14:paraId="0A9A1605" w14:textId="77777777" w:rsidTr="00424A6A">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="8834" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="45B1EC83" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00747C7E" w:rsidRDefault="00CB17CA" w:rsidP="00424A6A">
+            <w:pPr>
+              <w:pageBreakBefore/>
+              <w:spacing w:before="160" w:after="160" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体" w:hint="eastAsia"/>
+                <w:bCs/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体"/>
+                <w:bCs/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+              </w:rPr>
+              <w:t>4.3 数据流与数据治理方案</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="55CB290B" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00424A6A">
+            <w:pPr>
+              <w:pageBreakBefore/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="200" w:firstLine="480"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>数据在系统中的流向较为清晰：舆情文本经采集与清洗去重后进入样本库，再经分词与TF-IDF特征化，分别送入主题分类与情感模型，输出的标注结果沉淀为多维指标库；指标库向上支撑四维实证、预警检测与大屏展示。行情数据不参与文本建模，仅通过日期与舆情指标对齐，使两类数据口径清晰、互不污染，具体流向见图4-2。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="6DF26176" w14:textId="77777777" w:rsidR="00747C7E" w:rsidRDefault="00747C7E" w:rsidP="00747C7E">
+            <w:pPr>
+              <w:keepNext/>
+              <w:spacing w:before="120" w:after="40" w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+              </w:rPr>
+              <w:drawing>
+                <wp:inline distT="0" distB="0" distL="0" distR="0" wp14:anchorId="1832D933" wp14:editId="71C33AB6">
+                  <wp:extent cx="5040000" cy="2870923"/>
+                  <wp:effectExtent l="0" t="0" r="0" b="0"/>
+                  <wp:docPr id="4" name="Picture 4"/>
+                  <wp:cNvGraphicFramePr>
+                    <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+                  </wp:cNvGraphicFramePr>
+                  <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+                    <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                      <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                        <pic:nvPicPr>
+                          <pic:cNvPr id="0" name="fig2_4_dataflow.png"/>
+                          <pic:cNvPicPr/>
+                        </pic:nvPicPr>
+                        <pic:blipFill>
+                          <a:blip r:embed="rId8"/>
+                          <a:stretch>
+                            <a:fillRect/>
+                          </a:stretch>
+                        </pic:blipFill>
+                        <pic:spPr>
+                          <a:xfrm>
+                            <a:off x="0" y="0"/>
+                            <a:ext cx="5040000" cy="2870923"/>
+                          </a:xfrm>
+                          <a:prstGeom prst="rect">
+                            <a:avLst/>
+                          </a:prstGeom>
+                        </pic:spPr>
+                      </pic:pic>
+                    </a:graphicData>
+                  </a:graphic>
+                </wp:inline>
+              </w:drawing>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="0691DD3D" w14:textId="77777777" w:rsidR="00747C7E" w:rsidRPr="00747C7E" w:rsidRDefault="00747C7E" w:rsidP="00747C7E">
+            <w:pPr>
+              <w:keepNext/>
+              <w:spacing w:after="120" w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <w:r>
+              <w:t>图4-2 数据流图</w:t>
+            </w:r>
+            
+            
+          </w:p>
+          <w:p w14:paraId="24E119E5" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00CB17CA">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="200" w:firstLine="480"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>去重采取&#x201C;精确＋近似&#x201D;两级处理。先对标题作归一化后精确比对，剔除完全重复的条目；再在±2天的事件窗口内计算Jaccard相似度，将相似度较高的报道判为同一事件并合并为事件簇。这样既避免同一事件的多源报道被重复计数，也防止热度因重复统计而被高估。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="6AAB2A86" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00000000" w:rsidP="00CB17CA">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="200" w:firstLine="480"/>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <m:oMathPara>
+              <m:oMath>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>J</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub/>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                    <w:kern w:val="0"/>
+                    <w:sz w:val="24"/>
+                    <w:lang w:eastAsia="en-US"/>
+                    <w14:ligatures w14:val="none"/>
+                  </w:rPr>
+                  <m:t>J(A,B)=</m:t>
+                </m:r>
+                <m:f>
+                  <m:fPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:fPr>
+                  <m:num>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>|A∩B|</m:t>
+                    </m:r>
+                  </m:num>
+                  <m:den>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>|A∪B|</m:t>
+                    </m:r>
+                  </m:den>
+                </m:f>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                    <w:kern w:val="0"/>
+                    <w:sz w:val="24"/>
+                    <w:lang w:eastAsia="en-US"/>
+                    <w14:ligatures w14:val="none"/>
+                  </w:rPr>
+                  <m:t>，当J(A,B)≥0.8判定</m:t>
+                </m:r>
+                
+                
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" w:cs="微软雅黑" w:hint="eastAsia"/>
+                    <w:kern w:val="0"/>
+                    <w:sz w:val="24"/>
+                    <w:lang w:eastAsia="en-US"/>
+                    <w14:ligatures w14:val="none"/>
+                  </w:rPr>
+                  <m:t>为</m:t>
+                </m:r>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math" w:cs="MS Mincho" w:hint="eastAsia"/>
+                    <w:kern w:val="0"/>
+                    <w:sz w:val="24"/>
+                    <w:lang w:eastAsia="en-US"/>
+                    <w14:ligatures w14:val="none"/>
+                  </w:rPr>
+                  <m:t>同一事件</m:t>
+                </m:r>
+              </m:oMath>
+            </m:oMathPara>
+          </w:p>
+          <w:p w14:paraId="438B49B2" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00CB17CA">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="200" w:firstLine="480"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>噪声清理针对公告类（公司公告系列、纯公司名标题）、栏目稿（周报、精选、盘点、直播预告、回顾）与过短标题（不足6字）。由于证券时报电子版正文页受Web应用防火墙（Web Application Firewall，WAF）拦截，早期样本只保留标题级信息；文本统一去除HTML（HyperText Markup Language）标签与控制字符、压缩空白，日期限定在研究期内并规范为&#x201C;年-月-日 时:分:秒&#x201D;格式。</w:t>
+            </w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+          </w:p>
+          <w:p w14:paraId="51970489" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00747C7E" w:rsidRDefault="00CB17CA" w:rsidP="00747C7E">
+            <w:pPr>
+              <w:keepNext/>
+              <w:widowControl/>
+              <w:spacing w:before="160" w:after="160" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体" w:hint="eastAsia"/>
+                <w:bCs/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体"/>
+                <w:bCs/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+              </w:rPr>
+              <w:lastRenderedPageBreak/>
+              <w:t>4.4 关键算法与指标设计</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="2995D190" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00C7078E">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="100" w:firstLine="240"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>本节说明特征构造、情感模型、指标设计、实证方法与预警规则，参数与阈值以可复现为原则确定。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="73955A53" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00C7078E">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="100" w:firstLine="240"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>（1）特征工程：以jieba分词为基础，配合自建的半导体领域词典与停用词表，纠正专业术语被切碎的问题，再以TF-IDF对词项加权[17]：</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="43B71A43" w14:textId="77777777" w:rsidR="00747C7E" w:rsidRPr="00747C7E" w:rsidRDefault="00747C7E" w:rsidP="00747C7E">
+            <w:pPr>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <m:oMathPara>
+              <m:oMath>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>tfidf(t,d)=</m:t>
+                </m:r>
+                <m:f>
+                  <m:fPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:fPr>
+                  <m:num>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>n(t,d)</m:t>
+                    </m:r>
+                  </m:num>
+                  <m:den>
+                    <m:nary>
+                      <m:naryPr>
+                        <m:chr m:val="∑"/>
+                        <m:limLoc m:val="undOvr"/>
+                        <m:ctrlPr>
+                          <w:rPr>
+                            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                          </w:rPr>
+                        </m:ctrlPr>
+                      </m:naryPr>
+                      <m:sub>
+                        <m:r>
+                          <w:rPr>
+                            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                          </w:rPr>
+                          <m:t>k</m:t>
+                        </m:r>
+                      </m:sub>
+                      <m:sup/>
+                      <m:e>
+                        <m:r>
+                          <w:rPr>
+                            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                          </w:rPr>
+                          <m:t>n(k,d)</m:t>
+                        </m:r>
+                      </m:e>
+                    </m:nary>
+                  </m:den>
+                </m:f>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>×ln</m:t>
+                </m:r>
+                <m:f>
+                  <m:fPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:fPr>
+                  <m:num>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>N</m:t>
+                    </m:r>
+                  </m:num>
+                  <m:den>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>1+df(t)</m:t>
+                    </m:r>
+                  </m:den>
+                </m:f>
+              </m:oMath>
+            </m:oMathPara>
+          </w:p>
+          <w:p w14:paraId="62775CC5" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00C7078E">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="100" w:firstLine="240"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>（2）情感分类：三条路径各有侧重。FinBERT取[CLS]向量接全连接层，经Softmax输出三分类概率，并据此定义单条文本的情绪得分[16]；朴素贝叶斯采用拉普拉斯平滑估计后验概率[4-5]；随机森林以多数投票集成，节点划分依据基尼指数[18]。三模型共用同一份数据，按7:3划分训练集与测试集，经GridSearchCV调参并配合5折交叉验证，以准确率、精确率、召回率与F1值择优：</w:t>
+            </w:r>
+            
+            
+            
+            
+          </w:p>
+          <w:p w14:paraId="182EE901" w14:textId="77777777" w:rsidR="00747C7E" w:rsidRDefault="00747C7E" w:rsidP="00747C7E">
+            <w:pPr>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <m:oMathPara>
+              <m:oMath>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>p=softmax(W·</m:t>
+                </m:r>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>h</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>[CLS]</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>+b)，</m:t>
+                </m:r>
+                
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>s</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>i</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>=</m:t>
+                </m:r>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>p</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>pos</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>-</m:t>
+                </m:r>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>p</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>neg</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>∈[-1,1]</m:t>
+                </m:r>
+              </m:oMath>
+            </m:oMathPara>
+          </w:p>
+          <w:p w14:paraId="5AAD935E" w14:textId="77777777" w:rsidR="00747C7E" w:rsidRDefault="00747C7E" w:rsidP="00747C7E">
+            <w:pPr>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <m:oMathPara>
+              <m:oMath>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>P(c|d)∝P(c)·</m:t>
+                </m:r>
+                <m:nary>
+                  <m:naryPr>
+                    <m:chr m:val="∏"/>
+                    <m:limLoc m:val="undOvr"/>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:naryPr>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>i</m:t>
+                    </m:r>
+                  </m:sub>
+                  <m:sup/>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>P(</m:t>
+                    </m:r>
+                    <m:sSub>
+                      <m:sSubPr>
+                        <m:ctrlPr>
+                          <w:rPr>
+                            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                          </w:rPr>
+                        </m:ctrlPr>
+                      </m:sSubPr>
+                      <m:e>
+                        <m:r>
+                          <w:rPr>
+                            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                          </w:rPr>
+                          <m:t>w</m:t>
+                        </m:r>
+                      </m:e>
+                      <m:sub>
+                        <m:r>
+                          <w:rPr>
+                            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                          </w:rPr>
+                          <m:t>i</m:t>
+                        </m:r>
+                      </m:sub>
+                    </m:sSub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>|c)</m:t>
+                    </m:r>
+                  </m:e>
+                </m:nary>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>，P(w|c)=</m:t>
+                </m:r>
+                
+                <m:f>
+                  <m:fPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:fPr>
+                  <m:num>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>N(w,c)+1</m:t>
+                    </m:r>
+                  </m:num>
+                  <m:den>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>N(c)+|V|</m:t>
+                    </m:r>
+                  </m:den>
+                </m:f>
+              </m:oMath>
+            </m:oMathPara>
+          </w:p>
+          <w:p w14:paraId="4FFB6C57" w14:textId="77777777" w:rsidR="00747C7E" w:rsidRDefault="00747C7E" w:rsidP="00747C7E">
+            <w:pPr>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <m:oMathPara>
+              <m:oMath>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>ŷ=mode{</m:t>
+                </m:r>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>h</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>1</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>(d),…,</m:t>
+                </m:r>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>h</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>B</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>(d)}，Gini=1-</m:t>
+                </m:r>
+                
+                
+                <m:nary>
+                  <m:naryPr>
+                    <m:chr m:val="∑"/>
+                    <m:limLoc m:val="undOvr"/>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:naryPr>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>k</m:t>
+                    </m:r>
+                  </m:sub>
+                  <m:sup/>
+                  <m:e>
+                    <m:sSup>
+                      <m:sSupPr>
+                        <m:ctrlPr>
+                          <w:rPr>
+                            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                          </w:rPr>
+                        </m:ctrlPr>
+                      </m:sSupPr>
+                      <m:e>
+                        <m:sSub>
+                          <m:sSubPr>
+                            <m:ctrlPr>
+                              <w:rPr>
+                                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                              </w:rPr>
+                            </m:ctrlPr>
+                          </m:sSubPr>
+                          <m:e>
+                            <m:r>
+                              <w:rPr>
+                                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                              </w:rPr>
+                              <m:t>p</m:t>
+                            </m:r>
+                          </m:e>
+                          <m:sub>
+                            <m:r>
+                              <w:rPr>
+                                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                              </w:rPr>
+                              <m:t>k</m:t>
+                            </m:r>
+                          </m:sub>
+                        </m:sSub>
+                      </m:e>
+                      <m:sup>
+                        <m:r>
+                          <w:rPr>
+                            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                          </w:rPr>
+                          <m:t>2</m:t>
+                        </m:r>
+                      </m:sup>
+                    </m:sSup>
+                  </m:e>
+                </m:nary>
+              </m:oMath>
+            </m:oMathPara>
+          </w:p>
+          <w:p w14:paraId="7B7834B9" w14:textId="77777777" w:rsidR="00747C7E" w:rsidRDefault="00747C7E" w:rsidP="00747C7E">
+            <w:pPr>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <m:oMathPara>
+              <m:oMath>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>F1=</m:t>
+                </m:r>
+                <m:f>
+                  <m:fPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:fPr>
+                  <m:num>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>2PR</m:t>
+                    </m:r>
+                  </m:num>
+                  <m:den>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>P+R</m:t>
+                    </m:r>
+                  </m:den>
+                </m:f>
+              </m:oMath>
+            </m:oMathPara>
+          </w:p>
+          <w:p w14:paraId="4D8B855B" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00C7078E">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="100" w:firstLine="240"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>（3）多维指标：日度情绪指数SI与情绪分歧度SD以来源权重和全文权重加权聚合，避免短讯与深度稿被同等对待；关注热度H由报道量折算；主题熵E由各主题占比计算，用以刻画议题分散程度；时效维度以事件首报至报道峰值的时滞和热度半衰期表示：</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="7C87E07A" w14:textId="77777777" w:rsidR="00747C7E" w:rsidRDefault="00000000" w:rsidP="00747C7E">
+            <w:pPr>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+            </w:pPr>
+            <m:oMathPara>
+              <m:oMath>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>SI</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>t</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>=50+50×</m:t>
+                </m:r>
+                <m:f>
+                  <m:fPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:fPr>
+                  <m:num>
+                    <m:nary>
+                      <m:naryPr>
+                        <m:chr m:val="∑"/>
+                        <m:limLoc m:val="undOvr"/>
+                        <m:ctrlPr>
+                          <w:rPr>
+                            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                          </w:rPr>
+                        </m:ctrlPr>
+                      </m:naryPr>
+                      <m:sub>
+                        <m:r>
+                          <w:rPr>
+                            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                          </w:rPr>
+                          <m:t>i</m:t>
+                        </m:r>
+                      </m:sub>
+                      <m:sup/>
+                      <m:e>
+                        <m:sSub>
+                          <m:sSubPr>
+                            <m:ctrlPr>
+                              <w:rPr>
+                                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                              </w:rPr>
+                            </m:ctrlPr>
+                          </m:sSubPr>
+                          <m:e>
+                            <m:r>
+                              <w:rPr>
+                                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                              </w:rPr>
+                              <m:t>w</m:t>
+                            </m:r>
+                          </m:e>
+                          <m:sub>
+                            <m:r>
+                              <w:rPr>
+                                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                              </w:rPr>
+                              <m:t>i</m:t>
+                            </m:r>
+                          </m:sub>
+                        </m:sSub>
+                        <m:sSub>
+                          <m:sSubPr>
+                            <m:ctrlPr>
+                              <w:rPr>
+                                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                              </w:rPr>
+                            </m:ctrlPr>
+                          </m:sSubPr>
+                          <m:e>
+                            <m:r>
+                              <w:rPr>
+                                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                              </w:rPr>
+                              <m:t>s</m:t>
+                            </m:r>
+                          </m:e>
+                          <m:sub>
+                            <m:r>
+                              <w:rPr>
+                                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                              </w:rPr>
+                              <m:t>i</m:t>
+                            </m:r>
+                          </m:sub>
+                        </m:sSub>
+                      </m:e>
+                    </m:nary>
+                  </m:num>
+                  <m:den>
+                    <m:nary>
+                      <m:naryPr>
+                        <m:chr m:val="∑"/>
+                        <m:limLoc m:val="undOvr"/>
+                        <m:ctrlPr>
+                          <w:rPr>
+                            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                          </w:rPr>
+                        </m:ctrlPr>
+                      </m:naryPr>
+                      <m:sub>
+                        <m:r>
+                          <w:rPr>
+                            <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                          </w:rPr>
+                          <m:t>i</m:t>
+                        </m:r>
+                      </m:sub>
+                      <m:sup/>
+                      <m:e>
+                        <m:sSub>
+                          <m:sSubPr>
+                            <m:ctrlPr>
+                              <w:rPr>
+                                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                              </w:rPr>
+                            </m:ctrlPr>
+                          </m:sSubPr>
+                          <m:e>
+                            <m:r>
+                              <w:rPr>
+                                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                              </w:rPr>
+                              <m:t>w</m:t>
+                            </m:r>
+                          </m:e>
+                          <m:sub>
+                            <m:r>
+                              <w:rPr>
+                                <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                              </w:rPr>
+                              <m:t>i</m:t>
+                            </m:r>
+                          </m:sub>
+                        </m:sSub>
+                      </m:e>
+                    </m:nary>
+                  </m:den>
+                </m:f>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>，</m:t>
+                </m:r>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>H</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>t</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>=ln(1+</m:t>
+                </m:r>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>N</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>t</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>)，</m:t>
+                </m:r>
+                
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>E</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>t</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                  </w:rPr>
+                  <m:t>=-</m:t>
+                </m:r>
+                <m:nary>
+                  <m:naryPr>
+                    <m:chr m:val="∑"/>
+                    <m:limLoc m:val="undOvr"/>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:naryPr>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>k</m:t>
+                    </m:r>
+                  </m:sub>
+                  <m:sup/>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                      </w:rPr>
+                      <m:t>π(k,t)lnπ(k,t)</m:t>
+                    </m:r>
+                  </m:e>
+                </m:nary>
+              </m:oMath>
+            </m:oMathPara>
+          </w:p>
+          <w:p w14:paraId="03BBA228" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00C7078E">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="100" w:firstLine="240"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>（4）实证检验：构造日度面板{SI, H, E, R, Turnover}，其中R为半导体板块指数日收益率（主口径国证芯片指数，申万半导体指数作稳健性检验），Turnover为板块换手率。检验顺序为描述统计、Pearson与Spearman相关、k=−3至3的滞后相关与含滞后项回归，并以Granger因果检验判断舆情指标是否为收</w:t>
+            <w:lastRenderedPageBreak/><w:t>益的Granger原因[19]。非交易日新闻归并至下一交易日，15:00后发布计入次日：</w:t></w:r>
+            
+          </w:p>
+          <w:p w14:paraId="5048997E" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00000000" w:rsidP="00CB17CA">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="200" w:firstLine="480"/>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <m:oMathPara>
+              <m:oMath>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>R</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>t</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                    <w:kern w:val="0"/>
+                    <w:sz w:val="24"/>
+                    <w:lang w:eastAsia="en-US"/>
+                    <w14:ligatures w14:val="none"/>
+                  </w:rPr>
+                  <m:t>=α+</m:t>
+                </m:r>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>β</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>1</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>SI</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>t-1</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                    <w:kern w:val="0"/>
+                    <w:sz w:val="24"/>
+                    <w:lang w:eastAsia="en-US"/>
+                    <w14:ligatures w14:val="none"/>
+                  </w:rPr>
+                  <m:t>+</m:t>
+                </m:r>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>β</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>2</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>H</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>t-1</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                    <w:kern w:val="0"/>
+                    <w:sz w:val="24"/>
+                    <w:lang w:eastAsia="en-US"/>
+                    <w14:ligatures w14:val="none"/>
+                  </w:rPr>
+                  <m:t>+</m:t>
+                </m:r>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>β</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>3</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>R</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>t-1</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+                <m:r>
+                  <w:rPr>
+                    <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                    <w:kern w:val="0"/>
+                    <w:sz w:val="24"/>
+                    <w:lang w:eastAsia="en-US"/>
+                    <w14:ligatures w14:val="none"/>
+                  </w:rPr>
+                  <m:t>+</m:t>
+                </m:r>
+                <m:sSub>
+                  <m:sSubPr>
+                    <m:ctrlPr>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                    </m:ctrlPr>
+                  </m:sSubPr>
+                  <m:e>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>ε</m:t>
+                    </m:r>
+                  </m:e>
+                  <m:sub>
+                    <m:r>
+                      <w:rPr>
+                        <w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/>
+                        <w:kern w:val="0"/>
+                        <w:sz w:val="24"/>
+                        <w:lang w:eastAsia="en-US"/>
+                        <w14:ligatures w14:val="none"/>
+                      </w:rPr>
+                      <m:t>t</m:t>
+                    </m:r>
+                  </m:sub>
+                </m:sSub>
+              </m:oMath>
+            </m:oMathPara>
+          </w:p>
+          <w:p w14:paraId="0C356320" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00C7078E">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="100" w:firstLine="240"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>（5）预警规则：关键词命中预设风险词表（出口管制、制裁、涨价、减产、断供等）即触发；情绪突变以滚动窗口Z分数绝对值大于2触发；主题热度异常以主题报道量突破滚动均值两倍标准差或环比增幅超过100%触发。预警结果以工单形式记录，保留人工复核与误报标注的入口。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="772868C3" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00C7078E" w:rsidRDefault="00CB17CA" w:rsidP="00C7078E">
+            <w:pPr>
+              <w:keepNext/>
+              <w:widowControl/>
+              <w:spacing w:before="160" w:after="160" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体" w:hint="eastAsia"/>
+                <w:bCs/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体"/>
+                <w:bCs/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+              </w:rPr>
+              <w:t>4.5 可行性分析</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="6447EC23" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00CB17CA">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="200" w:firstLine="480"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>从现有条件看，课题在数据、技术与进度三方面均具备可行性。数据上，有效样本已达27,386条，覆盖任务书要求的全部信息类型；技术上，所依赖的开源组件与统计方法成熟稳定[4-8]，计算规模在本机即可完成，无需额外算力；进度上，采集与治理已经完成，剩余工作集中于建模、实证与系统开发，在任务期内可以收束。</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="363AD8C0" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00A7217C">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:after="40" w:line="440" w:lineRule="exact"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w14:paraId="13E7C270" w14:textId="77777777" w:rsidTr="00424A6A">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="8834" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="544B703E" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00BF56C3" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:before="160" w:after="160" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体" w:cs="黑体" w:hint="eastAsia"/>
+                <w:sz w:val="32"/>
+                <w:szCs w:val="32"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体" w:cs="黑体"/>
+                <w:sz w:val="32"/>
+                <w:szCs w:val="32"/>
+              </w:rPr>
+              <w:lastRenderedPageBreak/>
+              <w:t>五、进度安排</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="6D1DDDBA" w14:textId="77777777" w:rsidR="00C82FE0" w:rsidRPr="00C82FE0" w:rsidRDefault="00C82FE0" w:rsidP="00C82FE0">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>1.下达任务书</w:t>
+            <w:tab/><w:t>2026.11.6-2026.11.12</w:t></w:r>
+            
+          </w:p>
+          <w:p w14:paraId="2DD0154B" w14:textId="77777777" w:rsidR="00C82FE0" w:rsidRPr="00C82FE0" w:rsidRDefault="00C82FE0" w:rsidP="00C82FE0">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>2.学生完成开题报告</w:t>
+            <w:tab/><w:t>2026.11.13-2026.12.21</w:t></w:r>
+            
+          </w:p>
+          <w:p w14:paraId="22CDA74E" w14:textId="77777777" w:rsidR="00C82FE0" w:rsidRPr="00C82FE0" w:rsidRDefault="00C82FE0" w:rsidP="00C82FE0">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>3.学生完成开题报告答辩</w:t>
+            <w:tab/><w:t>2026.12.21-2026.12.27</w:t></w:r>
+            
+          </w:p>
+          <w:p w14:paraId="469812A2" w14:textId="77777777" w:rsidR="00C82FE0" w:rsidRPr="00C82FE0" w:rsidRDefault="00C82FE0" w:rsidP="00C82FE0">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>4.按照计划进行毕业设计（论文）指导和撰写（每周至少指导一次并由学生或指导教师在系统中提交指导记录）</w:t>
+            <w:tab/><w:t>2026.11.13-2027.5.20</w:t></w:r>
+            
+          </w:p>
+          <w:p w14:paraId="530FACA3" w14:textId="77777777" w:rsidR="00C82FE0" w:rsidRPr="00C82FE0" w:rsidRDefault="00C82FE0" w:rsidP="00C82FE0">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>5.提交论文第一稿</w:t>
+            <w:tab/><w:t>2027.1.1-2027.2.28</w:t></w:r>
+            
+          </w:p>
+          <w:p w14:paraId="1B5ED69D" w14:textId="77777777" w:rsidR="00C82FE0" w:rsidRPr="00C82FE0" w:rsidRDefault="00C82FE0" w:rsidP="00C82FE0">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>6.中期检查</w:t>
+            <w:tab/><w:t>2027.3.1</w:t></w:r>
+            
+          </w:p>
+          <w:p w14:paraId="205C0002" w14:textId="77777777" w:rsidR="00C82FE0" w:rsidRPr="00C82FE0" w:rsidRDefault="00C82FE0" w:rsidP="00C82FE0">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>7.论文检测（学生或指导教师可以在查重系统开放的时间段内根据设计（论文）进展情况参加检测，每个学生论文检测次数不超过2次，入库前，指导教师对答辩后修改的论文再次查重）</w:t>
+            <w:tab/><w:t>答辩前后</w:t></w:r>
+            
+          </w:p>
+          <w:p w14:paraId="0478FE55" w14:textId="77777777" w:rsidR="00C82FE0" w:rsidRPr="00C82FE0" w:rsidRDefault="00C82FE0" w:rsidP="00C82FE0">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>8.正式答辩</w:t>
+            <w:tab/><w:t>2027.4.25</w:t></w:r>
+            
+          </w:p>
+          <w:p w14:paraId="30C1BFCC" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00C82FE0" w:rsidP="00C82FE0">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>9.第二轮补答辩</w:t>
+            <w:tab/><w:t>2027.5.20前完成</w:t></w:r>
+            
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w14:paraId="30E41B7D" w14:textId="77777777" w:rsidTr="00424A6A">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="8834" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="3D1B078C" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00C82FE0" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:before="160" w:after="160" w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体" w:hint="eastAsia"/>
+                <w:bCs/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体"/>
+                <w:bCs/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:lastRenderedPageBreak/>
+              <w:t>参考文献</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="50FD5CED" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[1] 邵航, 刘用明. 投资者情绪、金融化与商品收益率[J]. 西南大学学报(社会科学版), </w:t>
+            <w:tab/><w:t>2023, 49(4): 148-161.</w:t></w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+          </w:p>
+          <w:p w14:paraId="22E2CC7D" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>[2] 姚远, 李艳, 李方方, 等. 情绪共振与股市波动[J]. 管理科学学报, 2026(8): 188-206.</w:t>
+            </w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+          </w:p>
+          <w:p w14:paraId="71CB8976" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>[3] 江志英, 李宇洋, 李佳桐, 等. 基于层次分析的长短记忆网络(AHP-LSTM)的食品安全</w:t>
+            </w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>网络</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:tab/>
+            <w:t>舆情预警模型[J]. 北京化工大学学报(自然科学版), 2021, 48(6): 98-107.</w:t></w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+          </w:p>
+          <w:p w14:paraId="28655A98" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>[4] 周志华. 机器学习[M]. 北京: 清华大学出版社, 2016.</w:t>
+            </w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+          </w:p>
+          <w:p w14:paraId="53515441" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>[5] 李航. 统计学习方法（第2版）[M]. 北京: 清华大学出版社, 2019.</w:t>
+            </w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+          </w:p>
+          <w:p w14:paraId="721A360D" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[6] 韩家炜, 坎伯, 裴健. 数据挖掘：概念与技术（第3版）[M]. 北京: 机械工业出版社, </w:t>
+            <w:tab/><w:t>2012.</w:t></w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+          </w:p>
+          <w:p w14:paraId="729874E6" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[7] 韦斯·麦金尼. 利用Python进行数据分析（第2版）[M]. 北京: 机械工业出版社, </w:t>
+            <w:tab/><w:t>2018.</w:t></w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+          </w:p>
+          <w:p w14:paraId="5DC99636" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>[8] 朱建平. 应用多元统计分析（第3版）[M]. 北京: 科学出版社, 2016.</w:t>
+            </w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+          </w:p>
+          <w:p w14:paraId="19947CCC" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[9] </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">Tetlock P C. Giving content to investor sentiment: The role of media in the stock market[J]. The </w:t>
+            <w:tab/><w:t>Journal of Finance, 2007, 62(3): 1139-1168.</w:t></w:r>
+            
+            
+          </w:p>
+          <w:p w14:paraId="70845627" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[10] </w:t>
+            </w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">Antweiler W, Frank M Z. Is all that talk just noise? The information content of internet </w:t>
+            <w:tab/><w:t xml:space="preserve">stock </w:t><w:tab/></w:r>
+            
+            
+            
+            
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>message boards[J]. The Journal of Finance, 2004, 59(3): 1259-1294.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="1FEA1147" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[11] </w:t>
+            </w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">Das S R, Chen M Y. Yahoo! for Amazon: Sentiment extraction from small talk on the web[J]. </w:t>
+            <w:tab/></w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>The Journal of Finance, 2007, 62(3): 1375-1404.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="71A5950D" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[12] </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">Baker M, Wurgler J. Investor sentiment and the cross-section of stock returns[J]. The Journal of </w:t>
+            <w:tab/></w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>Finance, 2006, 61(4): 1645-1680.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="7853FFC4" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[13] </w:t>
+            </w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">Loughran T, McDonald B. When is a liability not a liability? Textual analysis, dictionaries, and </w:t>
+            <w:tab/></w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>10-Ks[J]. The Journal of Finance, 2011, 66(1): 35-65.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="4987FFB5" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[14] </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">Bollen J, Mao H, Zeng X. Twitter mood predicts the stock market[J]. Journal of Computational </w:t>
+            <w:tab/></w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>Science, 2011, 2(1): 1-8.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="0169A630" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:lastRenderedPageBreak/>
+              <w:t xml:space="preserve">[15] </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">Devlin J, Chang M W, Lee K, et al. BERT: Pre-training of deep bidirectional transformers for </w:t>
+            <w:tab/></w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>language understanding[C]//Proceedings of NAACL-HLT. Minneapolis: ACL, 2019: 4171-</w:t>
+            <w:tab/></w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:tab/>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>4186.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="4D193456" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[16] </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">Araci D. FinBERT: Financial sentiment analysis with pre-trained language models[J]. arXiv </w:t>
+            <w:tab/></w:r>
+            
+            
+            
+            
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:tab/>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>preprint arXiv:1908.10063, 2019.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="5AF9AA39" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[17] </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">Salton G, Buckley C. Term-weighting approaches in automatic text retrieval[J]. Information </w:t>
+            <w:tab/></w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:tab/>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>Processing &amp; Management, 1988, 24(5): 513-523.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="37042FFD" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[18] </w:t>
+            </w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>Breiman L. Random forests[J]. Machine Learning, 2001, 45(1): 5-32.</w:t>
+            </w:r>
+            
+            
+          </w:p>
+          <w:p w14:paraId="36B1CA3D" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[19] </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">Granger C W J. Investigating causal relations by econometric models and cross-spectral </w:t>
+            <w:tab/></w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:tab/>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>methods[J]. Econometrica, 1969, 37(3): 424-438.</w:t>
+            </w:r>
+            
+            
+            
+            
+          </w:p>
+          <w:p w14:paraId="5DA84B05" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="001C5C12" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[20] </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>Da Z, Engelberg J, Gao P. In search of attention[J]. The Journal of Finance, 2011, 66(5): 1461-</w:t>
+            <w:tab/></w:r>
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>1499.</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="1C52D5E3" w14:textId="77777777" w:rsidR="00BF56C3" w:rsidRPr="007C676D" w:rsidRDefault="00CB17CA" w:rsidP="00687379">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="360" w:lineRule="auto"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">[21] </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">Vaswani A, Shazeer N, Parmar N, et al. Attention is all you need[C]//Advances in Neural </w:t>
+            <w:tab/></w:r>
+            
+            
+            
+            
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:tab/>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve"> </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:kern w:val="0"/>
+                <w:szCs w:val="21"/>
+                <w:lang w:eastAsia="en-US"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>Information Processing Systems. 2017: 5998-6008.</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w14:paraId="38C81AE5" w14:textId="77777777" w:rsidTr="00424A6A">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="8834" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="39FF62D4" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00BF56C3" w:rsidRDefault="00CB17CA" w:rsidP="000665DB">
+            <w:pPr>
+              <w:pageBreakBefore/>
+              <w:spacing w:before="160" w:after="160" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体" w:hint="eastAsia"/>
+                <w:bCs/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体"/>
+                <w:bCs/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:lastRenderedPageBreak/>
+              <w:t>指导教师意见：</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="157F1F62" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:after="200" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="48E3A733" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:after="200" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="60923CFF" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:after="200" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="653AEAEF" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:after="200" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="2053CD09" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:after="200" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="49ED8F90" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:after="200" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="39A9511E" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00CB17CA">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="200" w:firstLine="480"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">                                          </w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>指导教师签名：</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="2F99C284" w14:textId="77777777" w:rsidR="00BF56C3" w:rsidRPr="00BF56C3" w:rsidRDefault="00BF56C3" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w14:paraId="4214993F" w14:textId="77777777" w:rsidTr="00424A6A">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="8834" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w14:paraId="6FBC8DF8" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00BF56C3" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:before="160" w:after="160" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体" w:hint="eastAsia"/>
+                <w:bCs/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体"/>
+                <w:bCs/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>教研室审查意见：</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="2F9F4793" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:after="200" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="0C899C36" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:after="200" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="163A73E0" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:after="200" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="5B7C0AF3" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:after="200" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="40BCFD6B" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00CB17CA" w:rsidRDefault="00CB17CA" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:after="200" w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+          <w:p w14:paraId="2D52D65A" w14:textId="77777777" w:rsidR="00CB17CA" w:rsidRPr="00BF56C3" w:rsidRDefault="00CB17CA" w:rsidP="00CB17CA">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:ind w:firstLineChars="200" w:firstLine="480"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t xml:space="preserve">                                </w:t>
+            <w:tab/><w:tab/><w:tab/></w:r>
+            
+            
+            
+            <w:r>
+              <w:rPr>
+                <w:rFonts w:ascii="黑体" w:eastAsia="黑体" w:hAnsi="黑体"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="28"/>
+                <w:szCs w:val="28"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+              <w:t>教研室主任签名：</w:t>
+            </w:r>
+          </w:p>
+          <w:p w14:paraId="5DF6046C" w14:textId="77777777" w:rsidR="00BF56C3" w:rsidRPr="00CB17CA" w:rsidRDefault="00BF56C3" w:rsidP="00BF56C3">
+            <w:pPr>
+              <w:widowControl/>
+              <w:spacing w:line="440" w:lineRule="exact"/>
+              <w:jc w:val="left"/>
+              <w:rPr>
+                <w:rFonts w:ascii="宋体" w:hAnsi="宋体" w:hint="eastAsia"/>
+                <w:kern w:val="0"/>
+                <w:sz w:val="24"/>
+                <w14:ligatures w14:val="none"/>
+              </w:rPr>
+            </w:pPr>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w14:paraId="2B47E2F3" w14:textId="77777777" w:rsidR="0076669A" w:rsidRPr="00CB17CA" w:rsidRDefault="0076669A" w:rsidP="0076669A">
+      <w:pPr>
+        <w:spacing w:line="480" w:lineRule="auto"/>
+        <w:rPr>
+          <w:rFonts w:ascii="隶书" w:eastAsia="隶书"/>
+          <w:szCs w:val="21"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:sectPr w:rsidR="0076669A" w:rsidRPr="00CB17CA" w:rsidSect="00CB17CA">
+      <w:headerReference w:type="default" r:id="rId9"/>
+      <w:pgSz w:w="11906" w:h="16838"/>
+      <w:pgMar w:top="1985" w:right="1361" w:bottom="1418" w:left="1701" w:header="851" w:footer="992" w:gutter="0"/>
+      <w:cols w:space="720"/>
+      <w:docGrid w:type="lines" w:linePitch="312"/>
+    </w:sectPr>
+  </w:body>
+</w:document>

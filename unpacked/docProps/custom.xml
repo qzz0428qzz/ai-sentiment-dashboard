@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/custom-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes">
+  <property fmtid="{D5CDD505-2E9C-101B-9397-08002B2CF9AE}" pid="2" name="KSOProductBuildVer">
+    <vt:lpwstr>2052-12.1.0.29690</vt:lpwstr>
+  </property>
+  <property fmtid="{D5CDD505-2E9C-101B-9397-08002B2CF9AE}" pid="3" name="ICV">
+    <vt:lpwstr>261E7C06C2DF45799F06CBC087C0EB13_13</vt:lpwstr>
+  </property>
+  <property fmtid="{D5CDD505-2E9C-101B-9397-08002B2CF9AE}" pid="4" name="KSOTemplateDocerSaveRecord">
+    <vt:lpwstr>eyJoZGlkIjoiNjllYTQ4MzliNjVhOTM1YjBjZWM3MGRjYzNkNTdiZjAiLCJ1c2VySWQiOiI3MzQ0NDk3NDAifQ==</vt:lpwstr>
+  </property>
+</Properties>

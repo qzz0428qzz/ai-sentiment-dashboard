@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<w:settings xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:sl="http://schemas.openxmlformats.org/schemaLibrary/2006/main" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du">
+  <w:zoom w:percent="100"/>
+  <w:embedSystemFonts/>
+  <w:bordersDoNotSurroundHeader/>
+  <w:bordersDoNotSurroundFooter/>
+  <w:proofState w:spelling="clean" w:grammar="clean"/>
+  <w:defaultTabStop w:val="420"/>
+  <w:drawingGridVerticalSpacing w:val="156"/>
+  <w:characterSpacingControl w:val="compressPunctuation"/>
+  <w:noLineBreaksAfter w:lang="zh-CN" w:val="([{·&#x2018;&#x201C;〈《「『【〔〖（．［｛￡￥"/>
+  <w:noLineBreaksBefore w:lang="zh-CN" w:val="!),.:;?]}¨·ˇˉ―‖&#x2019;&#x201D;…∶、。〃々〉》」』】〕〗！＂＇），．：；？］｀｜｝～￠"/>
+  <w:doNotValidateAgainstSchema/>
+  <w:doNotDemarcateInvalidXml/>
+  <w:hdrShapeDefaults>
+    <o:shapedefaults v:ext="edit" spidmax="2050"/>
+  </w:hdrShapeDefaults>
+  <w:footnotePr>
+    <w:footnote w:id="-1"/>
+    <w:footnote w:id="0"/>
+  </w:footnotePr>
+  <w:endnotePr>
+    <w:endnote w:id="-1"/>
+    <w:endnote w:id="0"/>
+  </w:endnotePr>
+  <w:compat>
+    <w:spaceForUL/>
+    <w:balanceSingleByteDoubleByteWidth/>
+    <w:doNotLeaveBackslashAlone/>
+    <w:ulTrailSpace/>
+    <w:doNotExpandShiftReturn/>
+    <w:adjustLineHeightInTable/>
+    <w:useFELayout/>
+    <w:compatSetting w:name="compatibilityMode" w:uri="http://schemas.microsoft.com/office/word" w:val="15"/>
+    <w:compatSetting w:name="overrideTableStyleFontSizeAndJustification" w:uri="http://schemas.microsoft.com/office/word" w:val="1"/>
+    <w:compatSetting w:name="enableOpenTypeFeatures" w:uri="http://schemas.microsoft.com/office/word" w:val="1"/>
+    <w:compatSetting w:name="doNotFlipMirrorIndents" w:uri="http://schemas.microsoft.com/office/word" w:val="1"/>
+    <w:compatSetting w:name="differentiateMultirowTableHeaders" w:uri="http://schemas.microsoft.com/office/word" w:val="1"/>
+    <w:compatSetting w:name="useWord2013TrackBottomHyphenation" w:uri="http://schemas.microsoft.com/office/word" w:val="1"/>
+  </w:compat>
+  <w:docVars>
+    <w:docVar w:name="commondata" w:val="eyJoZGlkIjoiMDU3NzdkYjU3MjUzNzU1NjY4OWIyY2JhYmY3YWVmYTkifQ=="/>
+  </w:docVars>
+  <w:rsids>
+    <w:rsidRoot w:val="00581261"/>
+    <w:rsid w:val="00003689"/>
+    <w:rsid w:val="000665DB"/>
+    <w:rsid w:val="001C07A1"/>
+    <w:rsid w:val="001C5C12"/>
+    <w:rsid w:val="00224A0E"/>
+    <w:rsid w:val="00262AA2"/>
+    <w:rsid w:val="002C7FDF"/>
+    <w:rsid w:val="00317720"/>
+    <w:rsid w:val="00424A6A"/>
+    <w:rsid w:val="00507CF4"/>
+    <w:rsid w:val="005461EA"/>
+    <w:rsid w:val="0057327E"/>
+    <w:rsid w:val="00581261"/>
+    <w:rsid w:val="006820A4"/>
+    <w:rsid w:val="00687379"/>
+    <w:rsid w:val="00742854"/>
+    <w:rsid w:val="00747C7E"/>
+    <w:rsid w:val="0076669A"/>
+    <w:rsid w:val="007671D0"/>
+    <w:rsid w:val="00767E01"/>
+    <w:rsid w:val="007A1798"/>
+    <w:rsid w:val="007C676D"/>
+    <w:rsid w:val="008C089D"/>
+    <w:rsid w:val="0091447E"/>
+    <w:rsid w:val="00997A6B"/>
+    <w:rsid w:val="009D18EB"/>
+    <w:rsid w:val="00A7217C"/>
+    <w:rsid w:val="00A81A3B"/>
+    <w:rsid w:val="00A83B1D"/>
+    <w:rsid w:val="00A913A6"/>
+    <w:rsid w:val="00B30324"/>
+    <w:rsid w:val="00BB72D6"/>
+    <w:rsid w:val="00BF56C3"/>
+    <w:rsid w:val="00C7078E"/>
+    <w:rsid w:val="00C82FE0"/>
+    <w:rsid w:val="00CB17CA"/>
+    <w:rsid w:val="00CC0C69"/>
+    <w:rsid w:val="00CE36B5"/>
+    <w:rsid w:val="00D05268"/>
+    <w:rsid w:val="00D111F1"/>
+    <w:rsid w:val="00D1457B"/>
+    <w:rsid w:val="00E44076"/>
+    <w:rsid w:val="00EC1BD8"/>
+    <w:rsid w:val="00ED1986"/>
+    <w:rsid w:val="00F60A4B"/>
+    <w:rsid w:val="00FC568E"/>
+    <w:rsid w:val="01761E20"/>
+    <w:rsid w:val="037F364C"/>
+    <w:rsid w:val="03803793"/>
+    <w:rsid w:val="03FD4132"/>
+    <w:rsid w:val="05AF3B52"/>
+    <w:rsid w:val="05F9301F"/>
+    <w:rsid w:val="06006D63"/>
+    <w:rsid w:val="0800089D"/>
+    <w:rsid w:val="0B5C2086"/>
+    <w:rsid w:val="0B725406"/>
+    <w:rsid w:val="0C913FB2"/>
+    <w:rsid w:val="0CC46135"/>
+    <w:rsid w:val="0D222E5C"/>
+    <w:rsid w:val="0D9755F8"/>
+    <w:rsid w:val="11895257"/>
+    <w:rsid w:val="12902616"/>
+    <w:rsid w:val="12BE3627"/>
+    <w:rsid w:val="12E3308D"/>
+    <w:rsid w:val="151237B6"/>
+    <w:rsid w:val="16467BBB"/>
+    <w:rsid w:val="179E57D5"/>
+    <w:rsid w:val="17D403E0"/>
+    <w:rsid w:val="18870AEC"/>
+    <w:rsid w:val="1A277D03"/>
+    <w:rsid w:val="1A670100"/>
+    <w:rsid w:val="1A6C1BBA"/>
+    <w:rsid w:val="1B102545"/>
+    <w:rsid w:val="1B9413C8"/>
+    <w:rsid w:val="1C5A2A18"/>
+    <w:rsid w:val="1D0F26C0"/>
+    <w:rsid w:val="1D890952"/>
+    <w:rsid w:val="1DAE3742"/>
+    <w:rsid w:val="1E65704C"/>
+    <w:rsid w:val="1EB31B66"/>
+    <w:rsid w:val="1ED1023E"/>
+    <w:rsid w:val="1F925C1F"/>
+    <w:rsid w:val="204E5BDF"/>
+    <w:rsid w:val="20CC6F0F"/>
+    <w:rsid w:val="21A8797C"/>
+    <w:rsid w:val="21BA76AF"/>
+    <w:rsid w:val="22EC5858"/>
+    <w:rsid w:val="247E2C16"/>
+    <w:rsid w:val="264439EB"/>
+    <w:rsid w:val="27E86D24"/>
+    <w:rsid w:val="295142D9"/>
+    <w:rsid w:val="2A886554"/>
+    <w:rsid w:val="2A9A1E2C"/>
+    <w:rsid w:val="2ABA24CE"/>
+    <w:rsid w:val="2BC2788C"/>
+    <w:rsid w:val="2C3818FC"/>
+    <w:rsid w:val="2C933131"/>
+    <w:rsid w:val="2CB90C8F"/>
+    <w:rsid w:val="2CCE400E"/>
+    <w:rsid w:val="2D346567"/>
+    <w:rsid w:val="2D517119"/>
+    <w:rsid w:val="2D597D7C"/>
+    <w:rsid w:val="2E0771DF"/>
+    <w:rsid w:val="2EC568C9"/>
+    <w:rsid w:val="2ECB4CA9"/>
+    <w:rsid w:val="2F0A3A24"/>
+    <w:rsid w:val="2F1A353B"/>
+    <w:rsid w:val="30314FE0"/>
+    <w:rsid w:val="31794E91"/>
+    <w:rsid w:val="332130EA"/>
+    <w:rsid w:val="33C10429"/>
+    <w:rsid w:val="33CA5530"/>
+    <w:rsid w:val="35213875"/>
+    <w:rsid w:val="353C06AF"/>
+    <w:rsid w:val="353C420B"/>
+    <w:rsid w:val="35BE2E72"/>
+    <w:rsid w:val="37430506"/>
+    <w:rsid w:val="3744331D"/>
+    <w:rsid w:val="38B14F10"/>
+    <w:rsid w:val="38EF77E6"/>
+    <w:rsid w:val="392B4CC2"/>
+    <w:rsid w:val="39706B79"/>
+    <w:rsid w:val="3A013C75"/>
+    <w:rsid w:val="3A8C79E3"/>
+    <w:rsid w:val="3C447E49"/>
+    <w:rsid w:val="3C6F136A"/>
+    <w:rsid w:val="3CC01BC6"/>
+    <w:rsid w:val="3D4445A5"/>
+    <w:rsid w:val="3DF37D79"/>
+    <w:rsid w:val="3DFB10DA"/>
+    <w:rsid w:val="3E2C4A1C"/>
+    <w:rsid w:val="3E573E64"/>
+    <w:rsid w:val="3E950E30"/>
+    <w:rsid w:val="3F103144"/>
+    <w:rsid w:val="40303678"/>
+    <w:rsid w:val="416F3BBA"/>
+    <w:rsid w:val="423F533B"/>
+    <w:rsid w:val="439D4A0F"/>
+    <w:rsid w:val="444B446B"/>
+    <w:rsid w:val="44B14540"/>
+    <w:rsid w:val="45B24076"/>
+    <w:rsid w:val="46496788"/>
+    <w:rsid w:val="49B15492"/>
+    <w:rsid w:val="4A0D21C2"/>
+    <w:rsid w:val="4BBC5C4E"/>
+    <w:rsid w:val="4CA961D2"/>
+    <w:rsid w:val="4E0D2791"/>
+    <w:rsid w:val="50792360"/>
+    <w:rsid w:val="50DE0415"/>
+    <w:rsid w:val="51D3784E"/>
+    <w:rsid w:val="527C7EE5"/>
+    <w:rsid w:val="53B042EA"/>
+    <w:rsid w:val="53CC6C4A"/>
+    <w:rsid w:val="56737851"/>
+    <w:rsid w:val="58A106A5"/>
+    <w:rsid w:val="594B23BF"/>
+    <w:rsid w:val="595C637A"/>
+    <w:rsid w:val="59CE54CA"/>
+    <w:rsid w:val="5A1F15E5"/>
+    <w:rsid w:val="5A663955"/>
+    <w:rsid w:val="5C865DCB"/>
+    <w:rsid w:val="5D156F6C"/>
+    <w:rsid w:val="5E3E6996"/>
+    <w:rsid w:val="5EA91D5E"/>
+    <w:rsid w:val="5EE27322"/>
+    <w:rsid w:val="5F011E9E"/>
+    <w:rsid w:val="60795A64"/>
+    <w:rsid w:val="60FB0B6F"/>
+    <w:rsid w:val="61677FB2"/>
+    <w:rsid w:val="62314848"/>
+    <w:rsid w:val="636429FB"/>
+    <w:rsid w:val="64B12EB2"/>
+    <w:rsid w:val="64EC0EFA"/>
+    <w:rsid w:val="660202AA"/>
+    <w:rsid w:val="699D0A15"/>
+    <w:rsid w:val="69D6369D"/>
+    <w:rsid w:val="6BA442DD"/>
+    <w:rsid w:val="6C3D2933"/>
+    <w:rsid w:val="6C6C713A"/>
+    <w:rsid w:val="6DC5678C"/>
+    <w:rsid w:val="6E02353D"/>
+    <w:rsid w:val="6E4843FE"/>
+    <w:rsid w:val="6E55366C"/>
+    <w:rsid w:val="6EBF4F8A"/>
+    <w:rsid w:val="6FA0300D"/>
+    <w:rsid w:val="6FCF56A0"/>
+    <w:rsid w:val="71015D2D"/>
+    <w:rsid w:val="710870BC"/>
+    <w:rsid w:val="71D84CE0"/>
+    <w:rsid w:val="71DB657E"/>
+    <w:rsid w:val="72E476B5"/>
+    <w:rsid w:val="74367A9C"/>
+    <w:rsid w:val="76277FE4"/>
+    <w:rsid w:val="76B455F0"/>
+    <w:rsid w:val="77291B3A"/>
+    <w:rsid w:val="77D0106C"/>
+    <w:rsid w:val="78393FFF"/>
+    <w:rsid w:val="78EF0B61"/>
+    <w:rsid w:val="79FA156C"/>
+    <w:rsid w:val="7B6B0973"/>
+    <w:rsid w:val="7B9003DA"/>
+    <w:rsid w:val="7C4565E6"/>
+    <w:rsid w:val="7CE85FF3"/>
+    <w:rsid w:val="7D2E7EAA"/>
+    <w:rsid w:val="7D731D61"/>
+    <w:rsid w:val="7F5D1BAC"/>
+  </w:rsids>
+  <m:mathPr>
+    <m:mathFont m:val="Cambria Math"/>
+    <m:brkBin m:val="before"/>
+    <m:brkBinSub m:val="--"/>
+    <m:smallFrac m:val="0"/>
+    <m:dispDef/>
+    <m:lMargin m:val="0"/>
+    <m:rMargin m:val="0"/>
+    <m:defJc m:val="centerGroup"/>
+    <m:wrapIndent m:val="1440"/>
+    <m:intLim m:val="subSup"/>
+    <m:naryLim m:val="undOvr"/>
+  </m:mathPr>
+  <w:themeFontLang w:val="en-US" w:eastAsia="zh-CN"/>
+  <w:clrSchemeMapping w:bg1="light1" w:t1="dark1" w:bg2="light2" w:t2="dark2" w:accent1="accent1" w:accent2="accent2" w:accent3="accent3" w:accent4="accent4" w:accent5="accent5" w:accent6="accent6" w:hyperlink="hyperlink" w:followedHyperlink="followedHyperlink"/>
+  <w:doNotAutoCompressPictures/>
+  <w:shapeDefaults>
+    <o:shapedefaults v:ext="edit" spidmax="2050"/>
+    <o:shapelayout v:ext="edit">
+      <o:idmap v:ext="edit" data="2"/>
+    </o:shapelayout>
+  </w:shapeDefaults>
+  <w:decimalSymbol w:val="."/>
+  <w:listSeparator w:val=","/>
+  <w14:docId w14:val="27C964D4"/>
+  <w14:defaultImageDpi w14:val="0"/>
+  <w15:docId w15:val="{8AE620D5-A7DA-472B-AAD9-BC816C74FA65}"/>
+</w:settings>
